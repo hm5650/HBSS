@@ -52,7 +52,7 @@ do
 
 -- Gravel.cc (or HBSS :v)
 -- also if sum feats that just say locked its not a paywall it's basically your executor cant support dat shi or certain feat + feat can't mix
-getgenv().nameeeitttttohhhhhhmahhhhhgahhhhhh_ = "_C" --type '_C' for da testing version of gravel.cc :3
+getgenv().nameeeitttttohhhhhhmahhhhhgahhhhhh_ = "" --type '_C' for da testing version of gravel.cc :3
 
 -- build count
 do
