@@ -1,12 +1,14 @@
 *by Gpssickle! :D*
 
 ---
+idk links
 
 [HBSS_C](https://github.com/hm5650/HBSS_C/tree/main)
 
 [Sand](https://github.com/hm5650/Sand/blob/main/README.md)
 
-[![Reviewed on ScriptBlox!!! :D](https://scriptblox.com/badge/Universal-Script-GRAVEL.CC-229680)](https://scriptblox.com/script/Universal-Script-GRAVEL.CC-229680)
+It's also available in scriptblox :3
+[![Reviewed on ScriptBlox](https://scriptblox.com/badge/Universal-Script-Gravel-240724)](https://scriptblox.com/script/Universal-Script-Gravel-240724)
 
 <h1 align="center">Gravel.cc</h1>
 
@@ -22,15 +24,15 @@ This is the official repository for Gravel.cc!
 
 Im mostly active on [YOUTUBE](https://youtube.com/@gpssickle?si=H0dugKCbTpV_yGK7) or [SCRIPTBLOX](https://scriptblox.com/u/Gpssickle) if you guys want to see my random scripts :3
 
-**Warner**: Gravel.cc is still underdevelopment so elements/feats can change or become missing/unavailable & bugs can occur.
+**⚠ Warner**: Gravel.cc is still underdevelopment so elements/feats can change or become missing/unavailable & bugs can occur.
 
 ---
 
 # Loading G.cc
 
-![Loader](https://i.imgur.com/jrSilTP.png)
+![Loader](https://raw.githubusercontent.com/hm5650/HBSS/refs/heads/main/assets/imgs/uhhhidkkk.png)
 
-When executing the loadstring, you'll get these '2' buttons:
+When executing the loadstring, you'll get these '3' buttons:
 
 ---
 
@@ -44,7 +46,12 @@ When executing the loadstring, you'll get these '2' buttons:
 
 ---
 
-you could either choose a more deprecated version of Gravel.cc or a new & updated version.
+<img src="https://i.imgur.com/zfdignn.png" width="30" alt= "desc">
+"TESTING VERSION"
+
+---
+
+you could either choose a more deprecated version of Gravel.cc or a new & updated version... or even a buggy one
 
 # Loadstrings
 
@@ -101,312 +108,200 @@ A quick-references of features that Gravel.cc has :p
 
 ---
 
-## MainTab
+_Features also have symbols_
 
-- AntiKick - Blocks server kicks (needs hookmetamethod)
-- TeamTarget - Enemies / Teams / All / Specific Team
-- Specific Teams - Pick which teams to target (multi-select)
-- Target Blacklist - Make Gravel ignore specific players
-- Ignore Friends - Skip targeting your Roblox friends
-- TargetType - Players / NPCs / Both
-- Fov Mode - Fixed / Cursor / Touch (moves all FOV rings)
-- Reset Touch FOV - Puts touch FOV circle back in the middle
-- GetTarget - Closest / Farthest / Lowest Health / Highest Health / Lowest Health % / Closest To Crosshair / Closest To Cursor / Aim At You / Holding Tool / TargetSeen / Stick To Target
-- Targetseen Switch Rate - Delay between target switches
-- Ignore Forcefield - Skip spawn-protected players
-- Indicator UI - Small HUD showing current target + features
-  - Draggable, Always Visible, Size slider, Reset Position
-- QuickToggles - Mobile-friendly toggle buttons
-  - Selection dropdown, Draggable toggle, Size slider, Reset Position
-- Keybinds - Enable/disable, HoldKey mode, custom key per feature
-- AutoFarm - Toggle, Align Part, TP Max Range, TP Distance, Vertical Offset
-- Optimization
-  - Copy-paste Sand.cc optimizer code
-  - GetDescendants Radii - How far the scanner looks around your camera & character (higher = lag but more accuracy), default 1000
-  - GetDescendants Interval - How often the scanner re-sorts stuff (higher = less lag but less accurate), default 2
-- Updaters speed / Updaters - Performance vs accuracy
-- Cache Cleaners - Clear target cache interval
-- Save/Load
-  - New Save, Load Save, Delete Save, Delete All Saves
-  - Autoload on Game, Remove Autoload
-  - Saves List + Autoload List paragraphs
-- Mobile Controls - Custom mobile joystick + jump button
-  - Dynamic Layout, Drag Mode, Reset Positions
+`↳` - Sub-feature from a main-feature
+
+`⇵` - Sub-feature communicates to sub-feature
+
+`◇` - Feature is saved by the local config or per-game config
+
+`◆` - Feature is saved by the global config
+
+`❖` - Feature isn't compatible by save/loads, it doesn't mean it's broken
+
+`⚠` - Feature is unsafe, risky, buggy in certain conditions
+
+`■` - Feature is experimental
 
 ---
+
+Tabs are grouped into **Gravel**, **Combat**, **Player** and **Extras**.
+
+---
+
+# Gravel
+
+## HomeTab
+
+- Guide to the symbols, your build (Release / Testing), support links, gallery & about
+
+## MainTab
+
+- Client AntiKick + status
+- Targeting - TeamTarget, Specific Teams, TargetType, GetTarget, Targetseen Switch Rate
+- Target Filters - Blacklist, Ignore Friends / Forcefield / Translucent (+ cap)
+- Wallcheck Filter - Ignore No-Collision / Unanchored / Thin (+ cap) / Material
+- FOV - Fov Mode, X & Y axis, Calculation Rate, Reset Pos
+- Keybinds - custom key per feature + Panic key
+
+## RuntimeTab
+
+- Runtime Profile (Automatic / Manual) & Perf Monitor with levels, target FPS, game tracing
+- Scanner - GetDescendants Radii, Interval, Keep Warm
+- Updaters - speeds & paragraph refresh rate
+- Cache - cleaners, GC step, clean now
+- Task Manager - stop idle features, stop/slow tasks, resume all
+- Loading - Auto-skip, Preloading, Prewarm
+
+## HUDTab
+
+- Theme, UI Animation, music reaction, backdrop FPS, transparency, notifications, tag TextCursors
+- Indicator UI - draggable, always visible, size, reset
+- Mobile Controls - dynamic layout, edit, reset
+- QuickToggles - selection, draggable, size, reset
+
+## ConfigTab
+
+- New / Load / Overwrite / Delete saves, Restore Files
+- Autoload per game
+- Import / Export config (JSON)
+- Global Config - Autosave, Save, Reload, Restart
+- Danger Zone - Destroy Me, Rebuild
+
+---
+
+# Combat
 
 ## VisualsTab
 
-- ESP Master Toggle - Enables all ESP features
-- ESP Hertz - Refresh rate for ESP updates
-- Scoper - What to scan: Humanoids / ClickDetectors / TouchInterests / ProximityPrompts / Tools
-- Tracer Start Position - Center / Bottom / Top / BottomLeft / BottomRight / TopLeft / TopRight
-- Tracer ESP Only Targets - Only draw lines to current target
-- Offscreen Arrow Size - Big arrow or smol arrow
-- Offscreen Arrow Radius - How far arrows float from the middle of ur screen (or a fov circle)
-- ESP Colour Based On Health - Color shifts with HP
-- ESP Components
-  - Highlight ESP, Text ESP, Box ESP, Health ESP, Head Dot ESP, Tracer ESP
-  - Offscreen Arrows - Arrows pointing to ppl ur not looking at
-  - Offscreen Arrow Distance - Shows how many studs away they are
-  - Distance ESP - idk tbh for this one (needs Text ESP on)
-- Scene
-  - Brightness slider, ClockTime slider, Skybox Changer input
-  - FOV toggle + FOV value slider
-- ESP Colors - ESP, Target, Team, Tracer Line
-- SA1 FOV Colors - SilentAim (HB) ring normal + target
-- SA2 FOV Colors - SilentAim (HK) ring normal + target
-- Aimbot FOV Colors - Ring normal + target
-- TriggerBot FOV Colors - Ring normal + target
-- Hitbox Colors - Visualizer color
-- Reach Colors - Visualizer color
-- Interaction Aura Colors - Aura visualizer color
-- Theme - UI theme dropdown, UI Animation dropdown (ASCII / Stroke / Off), transparency slider, Tag TextCursor inputs, Notifications, Save/Reload UI settings
-
----
+- ESP Master - Hertz, Max Distance, Scoper, Target, team colors, health colors
+- ESP Components - Highlight, Text, Box, Health, Head Dot, Skeleton, Chams, Tracer, Offscreen Arrows
+  - ESP Method: CoreGui or Drawing.New
+- Scene - Brightness, ClockTime, Skybox Changer, FOV
+- Colors/Alpha - ESP, FOV rings & visualizers (+ shapes/materials)
 
 ## AntiAimTab
 
-- AntiAim Master Toggle
-- Modes (pick one):
-  - Raycast AntiAim - TP when aimed at
-  - Above Player - hover above nearest enemy
-  - Behind Player - TP behind nearest enemy
-  - Orbit Players - circle nearest enemy
-- Settings
-  - Teleport Distance (Raycast)
-  - Above Height
-  - Behind Distance
-  - Orbit Speed / Radius / Height
-- SpinBot - Toggle + speed slider
-- Desync - Toggle + transparency slider
-
----
+- Modes - Raycast / Above Player / Behind Player / Orbit (+ settings)
+- SpinBot
 
 ## AimbotTab
 
-- Aimbot Toggle
-- WallCheck - Raycast visibility check
-- 360° Aimbot - No FOV limit
-- AutoRotate - Use your Character instead of camera
-- Target Part - Head / HumanoidRootPart
-- Aim Method - CFrame / MouseMoveRel / Camera / MouseMove / Teleport
-- Aim Strength - 0 (none) to 1 (instant snap)
-- Prediction - Lead target movement
-- Aimbot Hertz - Update rate
-- FOV Radius - Screen-space aim circle
-- Target Range - Max world distance
-
----
+- WallCheck, 360, Target Part, Jitter, Strength, Prediction, Hertz, FOV, Range
+- Aim Method - CFrame / MouseMoveRel / MouseMove / AutoRotate
 
 ## TriggerbotTab
 
-- TriggerBot Toggle - Auto-shoot when target enters FOV
-- Wall Check - Raycast visibility check
-- Target Part - Head / HumanoidRootPart / Random
-- FOV Radius - Screen-space trigger circle
-- Target Range - Max world distance
-- Shoot Chance - 0-100%
-- Shoot Delay - Time between shots
-- PressDown - Hold mouse down instead of clicking
+- WallCheck, 360, Target Part, FOV, Range, Shoot Chance, Reaction Time, Shoot Delay, PressDown
 
----
+## SilentAimTab
 
-## SilentAimTab (HB)
+*(HB & HK are now ONE tab!!)*
 
-- SilentAim (HB) Toggle
-- WallCheck - Don't shoot through walls
-- Scale To Screen - Hitbox grows with distance
-- STS Distance - Prevents clipping into you
-- Target Part - Random / Head / HumanoidRootPart
-- Target Range - Max distance
-- HitChance - 0-100%
-- Headshot Chance - Only for Random part
-- Responsiveness - Update interval
-- FOV Radius - Ring size
-- Hitbox Transparency - Visual transparency
-
----
-
-## SilentAimTab2 (HK)
-
-- SilentAim (HK) Toggle
-- WallCheck - Visibility check (may lag)
-- WallBang - Shoot through walls
-- Bullet Teleport - Spawn bullet at target
-- 360 Mode - Ignore FOV
-- Target Part - Random / Head / HumanoidRootPart
-- Aim Methods - Raycast / FireServer / InvokeServer / Mouse.Hit (multi)
-- Hit Chance - 0-100%
-- Headshot Chance - For Random part
-- Prediction - Lead movement
-- Responsiveness - Update interval
-- FOV Radius / Target Range
-- Remote Gestalt - Custom remote name patterns
-- Detected Remotes - Live list of matched remotes
-
----
+- Aim Methods - Raycast / FireServer / InvokeServer / Mouse.Hit / CFrameCam / Hitbox
+- WallCheck, WallBang (+ Max Phases), Bullet Teleport, 360 Mode
+- Scale To Screen, Hit & Headshot Chance, Prediction, Responsiveness, RenderStep Priority
+- Remote Interceptor - Remote Gestalt + Detected Remotes
 
 ## GunModsTab
 
-- GunMods Toggle - Auto-finds ur gun's stats (modules, values, attributes) n changes em
-- Quick Mods
-  - FireRate / Damage / Range / Bullets Speed - Multiplier sliders
-  - No Recoil / No Spread / No Bullet Drop - Toggles
-  - Infinite Ammo / Instant Reload / Full Auto - Toggles
-- Param Editor
-  - Detected Params dropdown - live list of all detected stat names
-  - Param Info paragraph - type, category, current value, original value, ref count
-  - Param Value input + Apply Value / Reset Param / Reset All Overrides buttons
-- Add Param Name To Detect - custom detect names for weird/obfuscated guns
-- Deep Scan
-  - Scan Status paragraph - live progress/status
-  - Auto DeepScan toggle + Deep Scan Mode (Focused / Everything)
-  - Deep Scan Now button
-  - Clear Detected button
-  - Auto Scan Interval / Slice Budget / Max Keys Per Table / Min Match Score sliders
-- Detection Settings
-  - Read Tool ModuleScripts - requires gun ModuleScripts to edit cached settings
-  - Scan Backpack Guns - detect guns not equipped yet
-  - Apply Interval - how often mods re-apply
-
----
+- Quick Mods + Param Editor
+- Dictionary for custom param names
+- Deep Scan (auto or manual) & detection settings
 
 ## HitboxTab
 
-- Hitbox Toggle
-- Hitbox Size - 1 to 500
-- Hitbox Visualizer
-  - Toggle, Shape (Block/Sphere), Material (7 options), Transparency slider
-
----
+- Hitbox Size, Target Part, Hit Chance, Headshot Chance, Visualizer
 
 ## ReachTab
 
-- Reach Toggle
-- Reach Type - Sphere / Flat
-- Reach Distance - Input field
-- Show Visualizer - Toggle
-- Visualizer Material - 7 options
-- Visualizer Transparency - Slider
-- Auto Activate - Auto-click tools
-- Activate Delay - Slider
+- Reach Type & Method (TouchTransmitter / Size / Remote)
+- Distance, Remote Gestalt & Args, Visualizer, Auto Activate + delay
 
 ---
+
+# Player
 
 ## ClientTab
 
-- ClientMods Toggle
-- Noclip - Walk through parts
-- Flight - Creative-style fly + speed slider
-- Walkspeed - Toggle + slider
-- TPWalk - Teleport-walk + speed slider
-- Infinite Jump - Toggle
-- Jumppower - Toggle + slider
-- Gravity - Toggle + slider
-- HipHeight - Toggle + slider
-- Truss - Ladder fly
-- Airwalk - Walk on air
-- Auto Respawn - Respawn at death position
-
----
+- Noclip, Flight, Walkspeed & Jumppower - each with multiple methods
+- Infinite Jump, Gravity, HipHeight, Truss, Airwalk
+- Auto Respawn (CFrame / Motor / Part)
 
 ## WorldTab
 
-- ProxPrompts Mods - Hold Duration, Max Activation, Max Indicator
-- X-Ray - Toggle, Transparency, Blacklist (multi)
-- Interactions
-  - Function 2 Fire (TouchInterest / ClickDetectors / ProximityPrompts / Remotes)
-  - Fire All Once, Loop Fire All, Interval slider
-- Interaction Aura - Radius slider, Visualizer toggle, Shape, Material, Transparency
+- ProximityPrompt mods, X-Ray + blacklist
+- Interactions - Fire All / Loop Fire All, Interaction Aura
+
+## FarmTab
+
+- AutoFarm - Align Part, Max Range, Distance, Vertical Offset
+- Cframe View + Zoom
 
 ---
+
+# Extras
 
 ## MiscTab
 
-- BHop - Bunny hop toggle
-- Freecam - Fly with camera
-- AntiAfk - Prevent idle kick
-- Cframe View - Spectate enemies + Zoom slider
-- WallOver (Cam-Y) - Shoot over walls + Offset slider
+- Panic button, BHop, Freecam, WallOver
+- AntiAfk + GPU saver while idle
+- Banish - Players/NPCs, Seek, Prediction, Ignore Sitting
 
-*- Script Buttons (pls ignore): badapple, bringparts, Brick.cc, cookie, pop-up, notif, fling, invistool*
+*- Script Buttons (pls ignore): badapple, bringparts, Brick.cc, cookie, invistool, iwanttobanishthisspecificplayer*
 
----
+## ServerTab
+
+- Server Hop, Rejoin, copy server JobId
+- Detect Staffs - Notify / Join / Panic / Unload Gravel
+- FakNet - Desync, Hide Me, Position Delay, Position Stutter, Network Visualizer
 
 ## BGMTab
 
-- Play Music Toggle
-- Add Music - ID + Title inputs
-- Select Music - Dropdown
-- Delete Selected - Remove custom tracks
-- Volume / Pitch - Sliders
-- Save / Reload - Persist music settings
-
----
+- Music player - add/delete tracks, shuffle, volume, pitch
+- Extra sound options with range, 3D sound & custom IDs
 
 ## DevTab
 
-- Statistics Paragraph - FPS, ping, memory, uptime, errors/warnings
-- Console Output - Live LogService feed
-  - Filter: Show Prints / Warnings / Errors
-  - Clear Console, Copy Console Log
-- Lua Code Runner - Input, Run Code, Execution Output, Clear Output
+- Executor & Game Compatibility, stats
+- Console output, Lua code runner, Runtime Profiler
 - Utilities
-  - Open Developer Console
-  - Reset Stats
-  - Re-hook SilentAim (HK)
-  - Force Rescan Players
-
----
 
 ## InfoTab
 
-- Support Section - Social links, profile, game link
-- About Section - What Gravel is
-- Tabs Overview - Description of every tab
-- Guide Section - Full tutorials for:
-  - Setup, SilentAim (HB), SilentAim (HK), Hitbox, Aimbot, AntiAim, AutoFarm, ESP, ClientMods, TriggerBot, Keybinds, Save/Load, Troubleshooting, Known Limitations
-- Credits - WindUI, Alurt, Redliner
-- Update Log - Full version history
+- Guides, credits & Updatelog
 
 ---
 
 ## Default Keybinds
 
+*(changeable in MainTab)*
+
 | Key | Feature |
 |-----|---------|
-| E | SilentAim (HB) |
-| R | SilentAim (HK) |
+| End | Panic |
+| R | SilentAim |
 | Q | Aimbot |
 | F | AutoFarm |
 | L | AntiAim |
-| J | Desync |
+| J | FakNet |
 | X | TriggerBot |
 | V | BHop |
+| P | Freecam |
 | G | Hitbox |
 | Z | ESP |
 | N | ClientMods |
 | K | GunMods |
-| P | Freecam |
-| B | SilentAim (HB) WallCheck |
-| H | Aimbot WallCheck |
-| U | SilentAim (HK) WallCheck |
-| Y | TriggerBot WallCheck |
-| LeftAlt | HoldKey modifier |
-
 ---
 
 ## Quick Notes
 
 - Semi-universal, works on most generic shooters, not all games
 - Keyless & free & open source
-- HK features need hookmetamethod + hookfunction
-- TriggerBot is now Mobile-Friendly-ish with custom mobile controls
-- Autoload remembers a save per PlaceId
-- Save/Load saves your config settings as JSON
-- BGMTab supports custom music via rbxassetid
-- GunModsTab only works if the gun's stats live on the client, not the server
+- Some features depend on your executor (unsupported ones are locked)
+- GunMods only works if the gun's stats live on the client
+- Not ban-proof or bug-proof!!
 
 ---
 
@@ -415,22 +310,27 @@ A quick-references of features that Gravel.cc has :p
 <details>
   <summary>Active Tabs</summary>
 
-  1. MainTab
-  2. VisualsTab
-  3. AntiAimTab
-  4. AimbotTab
-  5. TriggerbotTab
-  6. SilentAimTab (HB)
-  7. SilentAimTab2 (HK)
-  8. GunModsTab
-  9. HitboxTab
-  10. ReachTab
-  11. ClientTab
-  12. WorldTab
-  13. MiscTab
-  14. BGMTab
-  15. DevTab
-  16. InfoTab
+  1. HomeTab
+  2. MainTab
+  3. RuntimeTab
+  4. HUDTab
+  5. ConfigTab
+  6. VisualsTab
+  7. AntiAimTab
+  8. AimbotTab
+  9. TriggerbotTab
+  10. SilentAimTab
+  11. GunModsTab
+  12. HitboxTab
+  13. ReachTab
+  14. ClientTab
+  15. WorldTab
+  16. FarmTab
+  17. MiscellaneousTab
+  18. ServerTab
+  19. BGMTab
+  20. DeveloperTab
+  21. InformationTab
 </details>
 
 <details>
@@ -446,15 +346,19 @@ A quick-references of features that Gravel.cc has :p
   
   V
   
-  >Gravel_Saves - stores .JSON Save files here!
+  >Gravel_Saves - stores .JSON Save files here! so as config.cfg
   
   V
   
-  >assets - stores other .JSON files (memory.json for autoload)
+  >assets - stores .MP3 files & memory.json.. So as the trashbin folder called G_bin which trashed deleted per-game save files and can be restored later till 60s
   
   V
   
-  >BGM - stores BGM settings
+  >imgs - stores a bunch of images
+  
+  V
+  
+  >gallery - stores sum of my art
 </details>
 
 ---
@@ -484,6 +388,9 @@ random art that appears when I'm bored :7
 <img src="https://i.imgur.com/tk1YXYL.png" width="200" alt= "anotheranothercoolart">
 <img src="https://i.imgur.com/i3GLMLs.png" width="200" alt= "anotheranotheranothercoolart">
 <img src="https://i.imgur.com/yGHxiTq.png" width="200" alt= "anotheranotheranotheranothercoolart">
+<img src="https://raw.githubusercontent.com/hm5650/HBSS/refs/heads/main/assets/imgs/gallery/imgravel.png" width="200" alt= "anotheranotheranotheranotheranothercoolart">
+<img src="https://raw.githubusercontent.com/hm5650/HBSS/refs/heads/main/assets/imgs/gallery/randomrender.png" width="200" alt= "anotheranotheranotheranotheranotheranothercoolart">
+
 
 pretty cool art right :3
 
@@ -493,5 +400,5 @@ pretty cool art right :3
 
 <p align="center">
   <i>"yway :3"</i><br>
-  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ- Gpssickle
+         - Gpssickle
 </p>
