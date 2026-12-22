@@ -138,25 +138,25 @@ Tabs are grouped into **Gravel**, **Combat**, **Player** and **Extras**.
 
 ## MainTab
 
-- Client AntiKick + status
-- Targeting - TeamTarget, Specific Teams, TargetType, GetTarget, Targetseen Switch Rate
-- Target Filters - Blacklist, Ignore Friends / Forcefield / Translucent (+ cap)
+- Startup Hook Delay, Client AntiKick + status
+- Targeting - TeamTarget (pick several), Specific Teams, TargetType, GetTarget (combine priorities), Targetseen Switch Rate
+- Target Filters - Blacklist, Ignore Friends / Teammates / Forcefield / Translucent (+ cap) / Dead (+ Death Scoper)
 - Wallcheck Filter - Ignore No-Collision / Unanchored / Thin (+ cap) / Material
-- FOV - Fov Mode, X & Y axis, Calculation Rate, Reset Pos
-- Keybinds - custom key per feature + Panic key
+- FOV - Fov Mode, Touch Cursor, Block Other Interactions, X & Y axis, Calculation Rate, Reset Pos
+- Keybinds - custom key per feature, Aim Bind + Panic key
 
 ## RuntimeTab
 
 - Runtime Profile (Automatic / Manual) & Perf Monitor with levels, target FPS, game tracing
-- Scanner - GetDescendants Radii, Interval, Keep Warm
+- Spike Detector + notifications, Tune Internals
 - Updaters - speeds & paragraph refresh rate
-- Cache - cleaners, GC step, clean now
+- Cache - cleaners, GC goal & step, clean now
 - Task Manager - stop idle features, stop/slow tasks, resume all
-- Loading - Auto-skip, Preloading, Prewarm
+- Loading - Auto-skip, Rectculling, Preloading, Prewarm, Frame Budget
 
 ## HUDTab
 
-- Theme, UI Animation, music reaction, backdrop FPS, transparency, notifications, tag TextCursors
+- Theme, UI Animation, music reaction + method, backdrop FPS, transparency, notifications, tag TextCursors
 - Indicator UI - draggable, always visible, size, reset
 - Mobile Controls - dynamic layout, edit, reset
 - QuickToggles - selection, draggable, size, reset
@@ -175,11 +175,17 @@ Tabs are grouped into **Gravel**, **Combat**, **Player** and **Extras**.
 
 ## VisualsTab
 
-- ESP Master - Hertz, Max Distance, Scoper, Target, team colors, health colors
+- ESP Master - Hertz, Max Distance, Scoper, Target, Distance Check, team colors, health colors
 - ESP Components - Highlight, Text, Box, Health, Head Dot, Skeleton, Chams, Tracer, Offscreen Arrows
   - ESP Method: CoreGui or Drawing.New
+  - Chams Method: BoxHandle or Viewport (real body thru walls)
+  - Tracer start position & targets-only, arrow size & radius
+- Minimap
+  - No Viewport (dots) or Viewport (whole map), with UAV / Vector themes
+  - Vector Prediction, Skip Unanchored / Transparent
+  - Size, Range, Map AutoRotate (N/S/E/W compass), draggable + reset position
 - Scene - Brightness, ClockTime, Skybox Changer, FOV
-- Colors/Alpha - ESP, FOV rings & visualizers (+ shapes/materials)
+- Colors/Alpha - ESP, Minimap, FOV rings & visualizers (+ shapes/materials)
 
 ## AntiAimTab
 
@@ -188,20 +194,20 @@ Tabs are grouped into **Gravel**, **Combat**, **Player** and **Extras**.
 
 ## AimbotTab
 
-- WallCheck, 360, Target Part, Jitter, Strength, Prediction, Hertz, FOV, Range
+- Require AimKey, WallCheck, 360, Target Part, Jitter, Strength, Prediction, Hertz, FOV, Range
 - Aim Method - CFrame / MouseMoveRel / MouseMove / AutoRotate
 
 ## TriggerbotTab
 
-- WallCheck, 360, Target Part, FOV, Range, Shoot Chance, Reaction Time, Shoot Delay, PressDown
+- Require AimKey, WallCheck, 360, Target Part, FOV, Range, Shoot Chance, Reaction Time, Shoot Delay, PressDown
 
 ## SilentAimTab
 
 *(HB & HK are now ONE tab!!)*
 
 - Aim Methods - Raycast / FireServer / InvokeServer / Mouse.Hit / CFrameCam / Hitbox
-- WallCheck, WallBang (+ Max Phases), Bullet Teleport, 360 Mode
-- Scale To Screen, Hit & Headshot Chance, Prediction, Responsiveness, RenderStep Priority
+- Require AimKey, WallCheck, WallBang (+ Max Phases), Bullet Teleport, 360 Mode
+- Scale To Screen (+ distance), Hitbox Transparency, Hit & Headshot Chance, Prediction, Jitter, Responsiveness, RenderStep Priority
 - Remote Interceptor - Remote Gestalt + Detected Remotes
 
 ## GunModsTab
@@ -245,7 +251,7 @@ Tabs are grouped into **Gravel**, **Combat**, **Player** and **Extras**.
 
 ## MiscTab
 
-- Panic button, BHop, Freecam, WallOver
+- Panic button, Custom Camera Zoom, BHop, Freecam, WallOver
 - AntiAfk + GPU saver while idle
 - Banish - Players/NPCs, Seek, Prediction, Ignore Sitting
 
@@ -253,9 +259,10 @@ Tabs are grouped into **Gravel**, **Combat**, **Player** and **Extras**.
 
 ## ServerTab
 
-- Server Hop, Rejoin, copy server JobId
-- Detect Staffs - Notify / Join / Panic / Unload Gravel
-- FakNet - Desync, Hide Me, Position Delay, Position Stutter, Network Visualizer
+- Server Hop, Join by JobId, Rejoin, copy server JobId
+- Detect Staffs - Notify / Join / Panic / Unload Gravel, Min Group Rank
+- FakNet - Desync, Hide Me, Position Delay, Position Stutter, Auto Replication, Anchor Me, Network Visualizer
+- Backtracking - Backtrack Time, Visualizer (see-thru walls toggle). Only lands hits in games that accept slightly old positions
 
 ## BGMTab
 
@@ -271,6 +278,7 @@ Tabs are grouped into **Gravel**, **Combat**, **Player** and **Extras**.
 ## InfoTab
 
 - Guides, credits & Updatelog
+- Copy this README
 
 ---
 
@@ -281,6 +289,7 @@ Tabs are grouped into **Gravel**, **Combat**, **Player** and **Extras**.
 | Key | Feature |
 |-----|---------|
 | End | Panic |
+| Right Mouse | Aim Bind (hold, for Require AimKey) |
 | R | SilentAim |
 | Q | Aimbot |
 | F | AutoFarm |
