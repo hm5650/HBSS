@@ -135,6 +135,7 @@ Tabs are grouped into **Gravel**, **Combat**, **Player** and **Extras**.
 ## HomeTab
 
 - Guide to the symbols, your build (Release / Testing), support links, gallery & about
+- Eel Slap (hold and drag to scrub) & Keep Monitor
 
 ## MainTab
 
@@ -156,9 +157,10 @@ Tabs are grouped into **Gravel**, **Combat**, **Player** and **Extras**.
 
 ## HUDTab
 
+- AimButtons - mobile hold buttons for Require AimKey features (drag one onto another to group), draggable, size, reset
 - Theme, UI Animation, music reaction + method, backdrop FPS, transparency, notifications, tag TextCursors
 - Indicator UI - draggable, always visible, size, reset
-- Mobile Controls - dynamic layout, edit, reset
+- Mobile Controls - dynamic layout, joystick & jump button size, edit, reset
 - QuickToggles - selection, draggable, size, reset
 
 ## ConfigTab
@@ -175,12 +177,12 @@ Tabs are grouped into **Gravel**, **Combat**, **Player** and **Extras**.
 
 ## VisualsTab
 
-- ESP Master - Hertz, Max Distance, Scoper, Target, Distance Check, team colors, health colors
+- ESP Master - Hertz, Recalibration Drawing Offset, Max Distance, Scoper, Target, Distance Check, team colors, health colors
 - ESP Components - Highlight, Text, Box, Health, Head Dot, Skeleton, Chams, Tracer, Offscreen Arrows
   - ESP Method: CoreGui or Drawing.New
   - Chams Method: BoxHandle or Viewport (real body thru walls)
   - Tracer start position & targets-only, arrow size & radius
-- Minimap
+- Minimap ■
   - No Viewport (dots) or Viewport (whole map), with UAV / Vector themes
   - Vector Prediction, Skip Unanchored / Transparent
   - Size, Range, Map AutoRotate (N/S/E/W compass), draggable + reset position
@@ -190,12 +192,14 @@ Tabs are grouped into **Gravel**, **Combat**, **Player** and **Extras**.
 ## AntiAimTab
 
 - Modes - Raycast / Above Player / Behind Player / Orbit (+ settings)
+- Sync - No PostSimulation / PostSimulation
+- Prediction, Flicker (+ interval), Aura (+ radius & visualizer)
 - SpinBot
 
 ## AimbotTab
 
-- Require AimKey, WallCheck, 360, Target Part, Jitter, Strength, Prediction, Hertz, FOV, Range
-- Aim Method - CFrame / MouseMoveRel / MouseMove / AutoRotate
+- Require AimKey, WallCheck, 360, Target Part, Jitter, Strength, Prediction, Bullet Prediction, Hertz, FOV, Range
+- Aim Method - CFrame / MouseMoveRel / AutoRotate
 
 ## TriggerbotTab
 
@@ -205,9 +209,10 @@ Tabs are grouped into **Gravel**, **Combat**, **Player** and **Extras**.
 
 *(HB & HK are now ONE tab!!)*
 
-- Aim Methods - Raycast / FireServer / InvokeServer / Mouse.Hit / CFrameCam / Hitbox
+- Aim Methods - Raycast / FireServer / InvokeServer / Mouse.Hit / TaskSheduler (formerly CFrameCam) / Hitbox
+- Cam Method for TaskSheduler - CFrame / MouseMoveRel
 - Require AimKey, WallCheck, WallBang (+ Max Phases), Bullet Teleport, 360 Mode
-- Scale To Screen (+ distance), Hitbox Transparency, Hit & Headshot Chance, Prediction, Jitter, Responsiveness, RenderStep Priority
+- User Check (+ radius), Hitbox Transparency, Hit & Headshot Chance, Prediction, Bullet Prediction, Jitter, Responsiveness, RenderStep Priority
 - Remote Interceptor - Remote Gestalt + Detected Remotes
 
 ## GunModsTab
@@ -219,6 +224,7 @@ Tabs are grouped into **Gravel**, **Combat**, **Player** and **Extras**.
 ## HitboxTab
 
 - Hitbox Size, Target Part, Hit Chance, Headshot Chance, Visualizer
+- User Check (+ radius & update rate)
 
 ## ReachTab
 
@@ -251,7 +257,8 @@ Tabs are grouped into **Gravel**, **Combat**, **Player** and **Extras**.
 
 ## MiscTab
 
-- Panic button, Custom Camera Zoom, BHop, Freecam, WallOver
+- Panic button, Custom Camera Zoom, BHop, Freecam, WallOver, Camera Noclip
+- Anti-Recoil - Recoil Compensation, CFrame / MouseMoveRel method, Require AimKey
 - AntiAfk + GPU saver while idle
 - Banish - Players/NPCs, Seek, Prediction, Ignore Sitting
 
@@ -262,7 +269,7 @@ Tabs are grouped into **Gravel**, **Combat**, **Player** and **Extras**.
 - Server Hop, Join by JobId, Rejoin, copy server JobId
 - Detect Staffs - Notify / Join / Panic / Unload Gravel, Min Group Rank
 - FakNet - Desync, Hide Me, Position Delay, Position Stutter, Auto Replication, Anchor Me, Network Visualizer
-- Backtracking - Backtrack Time, Visualizer (see-thru walls toggle). Only lands hits in games that accept slightly old positions
+- Backtracking ■ - Backtrack Time, Visualizer (see-thru walls toggle). Only lands hits in games that accept slightly old positions
 
 ## BGMTab
 
@@ -408,6 +415,6 @@ pretty cool art right :3
 <img src="https://i.imgur.com/ORn8h9o.png" width="100" alt= "colonthree">
 
 <p align="center">
-  <i>"yway :3"</i><br>
+  <i>"shi over 40k lines long or sum"</i><br>
          - Gpssickle
 </p>
