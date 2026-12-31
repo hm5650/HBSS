@@ -182,7 +182,7 @@ Tabs are grouped into **Gravel**, **Combat**, **Player** and **Extras**.
   - ESP Method: CoreGui or Drawing.New
   - Chams Method: BoxHandle or Viewport (real body thru walls)
   - Tracer start position & targets-only, arrow size & radius
-- Minimap ■
+- Minimap
   - No Viewport (dots) or Viewport (whole map), with UAV / Vector themes
   - Vector Prediction, Skip Unanchored / Transparent
   - Size, Range, Map AutoRotate (N/S/E/W compass), draggable + reset position
@@ -269,7 +269,7 @@ Tabs are grouped into **Gravel**, **Combat**, **Player** and **Extras**.
 - Server Hop, Join by JobId, Rejoin, copy server JobId
 - Detect Staffs - Notify / Join / Panic / Unload Gravel, Min Group Rank
 - FakNet - Desync, Hide Me, Position Delay, Position Stutter, Auto Replication, Anchor Me, Network Visualizer
-- Backtracking ■ - Backtrack Time, Visualizer (see-thru walls toggle). Only lands hits in games that accept slightly old positions
+- Backtracking - Backtrack Time, Visualizer (see-thru walls toggle). Only lands hits in games that accept slightly old positions
 
 ## BGMTab
 
